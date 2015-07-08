@@ -7,5 +7,5 @@ Examples from around the web, in no particular order. Please add to this list.
 
 The following are other FRP related examples. If learned people can some day offer transliterations to Promhx style, that could be helpful.
 
-* [Pong game in Elm](http://elm-lang.org/blog/making-pong)
+* [Pong game in Elm](http://elm-lang.org/blog/making-pong).
 
